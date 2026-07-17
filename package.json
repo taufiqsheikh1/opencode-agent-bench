@@ -1,0 +1,22 @@
+{
+  "name": "opencode-agent-bench",
+  "version": "1.0.0",
+  "description": "Benchmark your OpenCode agents against real coding tasks",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "opencode-agent-bench": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc",
+    "bench": "node dist/cli.js run --agent agents/opencode-default.yaml",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "yaml": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}

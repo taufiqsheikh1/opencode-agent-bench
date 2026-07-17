@@ -1,0 +1,12 @@
+name: reverse-string
+category: bug-fix
+difficulty: easy
+languages: [python]
+prompt: |
+  The `reverse_string(s)` function is supposed to return the string reversed,
+  but it has a bug causing it to return `None`. Fix the function in main.py
+  so that all tests in test.py pass. Do not change the test file.
+verification:
+  command: python -m pytest test.py -q
+  success_exit: 0
+  timeout: 60

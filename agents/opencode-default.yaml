@@ -1,0 +1,9 @@
+name: opencode-default
+description: Baseline — no custom prompt, just the default opencode agent
+model: ""
+prompt: ""
+temperature: 0
+permissions:
+  read: allow
+  edit: allow
+  bash: ask

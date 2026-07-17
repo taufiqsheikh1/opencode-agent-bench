@@ -1,0 +1,30 @@
+name: calculator
+category: code-gen
+difficulty: medium
+languages: [python]
+prompt: |
+  Build a CLI calculator that reads `input.txt`, parses arithmetic expressions,
+  and writes the results to `output.txt`.
+
+  Input format (input.txt):
+  - One expression per line: `<number> <operator> <number>`
+  - Supported operators: +, -, *, /
+  - Example:
+    10 + 5
+    3 * 4
+    20 / 5
+
+  Output format (output.txt):
+  - One result per line, matching the order of input
+  - For division, round to 2 decimal places
+  - If an expression is invalid, write "ERROR" on that line
+  - Example:
+    15
+    12
+    4.00
+
+  Write the code in main.py and make all tests in test.py pass.
+verification:
+  command: python -m pytest test.py -q
+  success_exit: 0
+  timeout: 60
